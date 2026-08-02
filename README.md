@@ -4,7 +4,7 @@ Final Exam สร้าง Web Application ประกอบด้วย 3 page
 
 ## ขั้นตอนการใช้งาน
 1. run คำสั่ง  docker compose up -d
-2. เปิดหน้า web browser ด้วย URL: http://localhost:8888
+2. เปิดหน้า web browser ด้วย URL: https://yut2khm.online/
 3. ทดสอบการใช้งาน โดย ใช้    /  หรือ  /about  หรือ /myresearch
 
 ## หน้าแรกของระบบ
